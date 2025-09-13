@@ -43,7 +43,7 @@ I'm a **student** and an aspiring developer passionate about web technologies, c
 
 ## 📫 Connect with Me
 
-- [LinkedIn](https://www.linkedin.com/in/archana-yadav-2381272a9/)
+- [LinkedIn} (www.linkedin.com/in/archana-yadav-b7639b28b)
 
 ## ✨ Fun Fact
 
